@@ -1,0 +1,6 @@
+version:3955
+resourcePacks:["vanilla","fabric","file/Harvest-Town-128x.zip"]
+onboardAccessibility:false
+tutorialStep:none
+maxFps:120
+renderDistance:10
