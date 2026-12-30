@@ -63,8 +63,13 @@
   ]
  },
  "format": 1,
- "version": "1.2.0.launcher",
+ "version": "1.3.0",
  "news": [
+  {
+   "version": "1.3.0",
+   "date": "2026-12-31",
+   "text": "Neu: Event-Kalender. Du findest ihn im Buch beim Kalender\nRegenbogenparty: startet am Freitag, 1. Januar um 10:00 Uhr und läuft bis Sonntag, 20:00 Uhr\nNach einem Regentag kommt mit 20 % ein Sonnentag mit Regenbogen, den du am Himmel siehst\nAn Regenbogentagen: 50 % höhere Chance auf perfekte Pflanzen, mehr Ertrag und bessere Preise\nDie Wichtel schaffen an Regenbogentagen die Hälfte mehr\nWährend der Party regnet es öfter\nFreunde: „Besuchen“ in der Freundesliste funktioniert jetzt\nUnter „Höfe besuchen“ stehen jetzt die Höfe aller Spieler auf dem Server\nDein Hof: offen für alle, nur für Freunde oder geschlossen, ganz wie du willst\nEingeladene Freunde können deinem Hof beitreten und dort mit eigener Ausdauer mitarbeiten\nWer auf einem fremden Hof zusammenbricht, wacht im Krankenhaus im eigenen Dorf auf\nVerbessert: Nach einer Zwischensequenz wird die Umgebung neu geladen, damit das Bild nicht schwarz bleibt\nBehoben: Möbel und Geräte auf dem Hof lassen sich zuverlässig wieder aufheben\n„Einladen“ heißt jetzt „Heimnetz“ und erklärt, was es macht"
+  },
   {
    "version": "1.2.0.launcher",
    "date": "2026-12-30",
@@ -107,10 +112,10 @@
    "size": 261151
   },
   {
-   "path": "mods/HT_Game-1.2.0.jar",
-   "name": "HT_Game-1.2.0.jar",
-   "sha1": "dd0ac72792413578e144972e07c565668a13f8de",
-   "size": 29134989
+   "path": "mods/HT_Game-1.3.0.jar",
+   "name": "HT_Game-1.3.0.jar",
+   "sha1": "5450879c7b43a2332a2f75ca3fc8d3d91168dcd4",
+   "size": 28505378
   },
   {
    "path": "mods/HT_Mine-1.2.0.jar",
@@ -131,10 +136,10 @@
    "size": 234857
   },
   {
-   "path": "mods/HT_Valley-1.2.0.jar",
-   "name": "HT_Valley-1.2.0.jar",
-   "sha1": "c15e01770620ebd1d224cc584c7a7aa48a824bcf",
-   "size": 2376670
+   "path": "resourcepacks/Harvest-Town-128x.zip",
+   "name": "Harvest-Town-128x.zip",
+   "sha1": "68beb689498468de5d6c8a74e756ea9b0ebd7597",
+   "size": 93643806
   },
   {
    "path": "mods/fabric-api-0.116.11+1.21.1.jar",
@@ -150,10 +155,10 @@
    "once": true
   },
   {
-   "path": "resourcepacks/Harvest-Town-128x.zip",
-   "name": "Harvest-Town-128x.zip",
-   "sha1": "09abacf0f55199cbe496084b86fc4af0853955cb",
-   "size": 93518061
+   "path": "mods/HT_Valley-1.3.0.jar",
+   "name": "HT_Valley-1.3.0.jar",
+   "sha1": "a90f6bae53a7ebdf45cb6a2f368128b1db0c3625",
+   "size": 2506348
   }
  ],
  "plans": [
