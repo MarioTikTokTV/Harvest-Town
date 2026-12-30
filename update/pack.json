@@ -63,11 +63,16 @@
   ]
  },
  "format": 1,
- "version": "1.3.0",
+ "version": "1.3.01",
  "news": [
   {
+   "version": "1.3.01",
+   "date": "2026-12-30",
+   "text": "Freunde und Höfe: Die Listen aktualisieren sich jetzt sofort, auch wenn sie schon offen sind\nGrünes Quadrat: online. Graues Quadrat: offline\nOranges Quadrat: abwesend, seit über 5 Minuten nicht bewegt\nRotes Quadrat: Hof geschlossen\nAufgeräumt: Befehle, die nichts mit Harvest Town zu tun haben, sind entfernt"
+  },
+  {
    "version": "1.3.0",
-   "date": "2026-12-31",
+   "date": "2026-12-30",
    "text": "Neu: Event-Kalender. Du findest ihn im Buch beim Kalender\nRegenbogenparty: startet am Freitag, 1. Januar um 10:00 Uhr und läuft bis Sonntag, 20:00 Uhr\nNach einem Regentag kommt mit 20 % ein Sonnentag mit Regenbogen, den du am Himmel siehst\nAn Regenbogentagen: 50 % höhere Chance auf perfekte Pflanzen, mehr Ertrag und bessere Preise\nDie Wichtel schaffen an Regenbogentagen die Hälfte mehr\nWährend der Party regnet es öfter\nFreunde: „Besuchen“ in der Freundesliste funktioniert jetzt\nUnter „Höfe besuchen“ stehen jetzt die Höfe aller Spieler auf dem Server\nDein Hof: offen für alle, nur für Freunde oder geschlossen, ganz wie du willst\nEingeladene Freunde können deinem Hof beitreten und dort mit eigener Ausdauer mitarbeiten\nWer auf einem fremden Hof zusammenbricht, wacht im Krankenhaus im eigenen Dorf auf\nVerbessert: Nach einer Zwischensequenz wird die Umgebung neu geladen, damit das Bild nicht schwarz bleibt\nBehoben: Möbel und Geräte auf dem Hof lassen sich zuverlässig wieder aufheben\n„Einladen“ heißt jetzt „Heimnetz“ und erklärt, was es macht"
   },
   {
@@ -155,10 +160,10 @@
    "once": true
   },
   {
-   "path": "mods/HT_Valley-1.3.0.jar",
-   "name": "HT_Valley-1.3.0.jar",
-   "sha1": "a90f6bae53a7ebdf45cb6a2f368128b1db0c3625",
-   "size": 2506348
+   "path": "mods/HT_Valley-1.3.01.jar",
+   "name": "HT_Valley-1.3.01.jar",
+   "sha1": "2c49fbafc750c3ef0feaaece1e8106d9ba5a2626",
+   "size": 2513074
   }
  ],
  "plans": [
