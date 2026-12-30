@@ -1,0 +1,154 @@
+{
+ "minecraft": "1.21.1",
+ "loader": {
+  "id": "fabric-loader-0.18.6-1.21.1",
+  "inheritsFrom": "1.21.1",
+  "type": "release",
+  "mainClass": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+  "arguments": {
+   "game": [],
+   "jvm": [
+    "-DFabricMcEmu= net.minecraft.client.main.Main "
+   ]
+  },
+  "libraries": [
+   {
+    "name": "org.ow2.asm:asm:9.9",
+    "url": "https://maven.fabricmc.net/",
+    "sha1": "c29635c8a7afa03d74b33c1884df8abb2b3f3dcc",
+    "size": 126122
+   },
+   {
+    "name": "org.ow2.asm:asm-analysis:9.9",
+    "url": "https://maven.fabricmc.net/",
+    "sha1": "0bf4fa6e66638851c1cd22c2caea0c3ee5d5f437",
+    "size": 35149
+   },
+   {
+    "name": "org.ow2.asm:asm-commons:9.9",
+    "url": "https://maven.fabricmc.net/",
+    "sha1": "db9165a3bf908ded6b08612d583a15d1d0c7bda0",
+    "size": 74348
+   },
+   {
+    "name": "org.ow2.asm:asm-tree:9.9",
+    "url": "https://maven.fabricmc.net/",
+    "sha1": "f8de6eead6d24dd0f45bd065bbe112b2cda6ea21",
+    "size": 51947
+   },
+   {
+    "name": "org.ow2.asm:asm-util:9.9",
+    "url": "https://maven.fabricmc.net/",
+    "sha1": "42fdfc0508b43807c8078d6e82ecff2ce2112ae8",
+    "size": 94565
+   },
+   {
+    "name": "net.fabricmc:sponge-mixin:0.17.0+mixin.0.8.7",
+    "url": "https://maven.fabricmc.net/",
+    "sha1": "cf31463202f72d03b0ef1e1e38e8ee71b7faaab6",
+    "size": 1505269
+   },
+   {
+    "name": "net.fabricmc:intermediary:1.21.1",
+    "url": "https://maven.fabricmc.net/",
+    "sha1": "4b96f58657aa282efa6bb8ae9369c2d42cf96e8c",
+    "size": 657725
+   },
+   {
+    "name": "net.fabricmc:fabric-loader:0.18.6",
+    "url": "https://maven.fabricmc.net/",
+    "sha1": "b823a25197a42c7f32bb904f187cd05730e8873c",
+    "size": 1959227
+   }
+  ]
+ },
+ "format": 1,
+ "version": "1.2.0",
+ "news": [
+  {
+   "version": "1.2.0",
+   "date": "2026-12-30",
+   "text": "Urlaub: ab dem zweiten Jahr mit dem Schiff in die Muschelbucht, bis zu 7 Tage\nAcht neue Bewohner, sieben Spiele und zwölf Andenken zum Verschenken\nHöfe besuchen: auf Servern die Höfe der anderen ansehen\nVerkaufsbank am Haus: verkaufe gegen Gold oder andere Waren\nBienenstöcke: Honig, Bienenwachs und bessere Ernten in der Nähe\nTee und Reis zum Anbauen, dazu acht neue Gerichte\nNeues Musikstück für die Muschelbucht"
+  },
+  {
+   "version": "1.1.0",
+   "date": "2026-12-29",
+   "text": "Eigene Musik: 14 Stücke für Jahreszeiten, Dorf, Mine, Wald, Strand, Regen, Nacht und Feste\nNeues Hauptmenü und alle Fenster in Holz und Pergament\nNeue Schnellleiste, Herzen und Schilder\nUpdates kommen jetzt vor dem Spielen\nBehoben: fehlende Beschriftung beim Tierkauf"
+  }
+ ],
+ "files": [
+  {
+   "path": "mods/HT_Combat-1.2.0.jar",
+   "name": "HT_Combat-1.2.0.jar",
+   "sha1": "a70f8e29607cafd5c6ce2d0b39f8eef3a22d0925",
+   "size": 156751
+  },
+  {
+   "path": "mods/HT_Core-1.2.0.jar",
+   "name": "HT_Core-1.2.0.jar",
+   "sha1": "aebff7d9012fea30d1a42f1a7f2c7d639a83b319",
+   "size": 633561
+  },
+  {
+   "path": "mods/HT_Farming-1.2.0.jar",
+   "name": "HT_Farming-1.2.0.jar",
+   "sha1": "70a8e8e5d7390df5297bb21e3e8cff6568504334",
+   "size": 576978
+  },
+  {
+   "path": "mods/HT_Forest-1.2.0.jar",
+   "name": "HT_Forest-1.2.0.jar",
+   "sha1": "b20c00c4a0506e8e514edf6951d2e360ccae53dc",
+   "size": 261151
+  },
+  {
+   "path": "mods/HT_Game-1.2.0.jar",
+   "name": "HT_Game-1.2.0.jar",
+   "sha1": "dd0ac72792413578e144972e07c565668a13f8de",
+   "size": 29134989
+  },
+  {
+   "path": "mods/HT_Mine-1.2.0.jar",
+   "name": "HT_Mine-1.2.0.jar",
+   "sha1": "b6684285cfe2e04037dd5401a9d7209e2de4cecb",
+   "size": 184352
+  },
+  {
+   "path": "mods/HT_Monsters-1.2.0.jar",
+   "name": "HT_Monsters-1.2.0.jar",
+   "sha1": "50f520cbbfc1fef73c4dcefffd1bb21490de4273",
+   "size": 235253
+  },
+  {
+   "path": "mods/HT_Trees-1.2.0.jar",
+   "name": "HT_Trees-1.2.0.jar",
+   "sha1": "ff099f61ab549575614285180a2d765f244cb638",
+   "size": 234857
+  },
+  {
+   "path": "mods/HT_Valley-1.2.0.jar",
+   "name": "HT_Valley-1.2.0.jar",
+   "sha1": "c15e01770620ebd1d224cc584c7a7aa48a824bcf",
+   "size": 2376670
+  },
+  {
+   "path": "mods/fabric-api-0.116.11+1.21.1.jar",
+   "name": "fabric-api-0.116.11_1.21.1.jar",
+   "sha1": "65f4e8b9dcbad6697b2fb32fa0bb937ec5efcd84",
+   "size": 2426356
+  },
+  {
+   "path": "options.txt",
+   "name": "options.txt",
+   "sha1": "44008a9ba946647aae9ca0bc31c49f70dd7130e4",
+   "size": 151,
+   "once": true
+  },
+  {
+   "path": "resourcepacks/Harvest-Town-128x.zip",
+   "name": "Harvest-Town-128x.zip",
+   "sha1": "09abacf0f55199cbe496084b86fc4af0853955cb",
+   "size": 93518061
+  }
+ ]
+}
