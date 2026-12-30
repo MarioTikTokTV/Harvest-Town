@@ -63,8 +63,13 @@
   ]
  },
  "format": 1,
- "version": "1.2.0",
+ "version": "1.2.0.launcher",
  "news": [
+  {
+   "version": "1.2.0.launcher",
+   "date": "2026-12-30",
+   "text": "Ab jetzt steht hier auch, was als Nächstes kommt. Alles wird nach und nach umgesetzt, Termine können sich noch ändern\nEvents laufen immer von Freitag 10:00 Uhr bis Sonntag 20:00 Uhr\n31. Dezember bis 6. Januar: jeden Tag ein kleines Update, zum Beispiel Talkarte, Ordnen per Klick und Talzeitung\n1. bis 3. Januar: Regenbogenparty\n8. bis 10. Januar: Matschiges Dorf\n15. bis 17. Januar: Glühwürmchen-Nacht\n22. bis 24. Januar: Rennstrecken-Rallye\n29. bis 31. Januar: Schatzsuche\nIm Februar: Maskenfest, Herzenspost zum Valentinstag, zweite Rallye und Wichtel-Olympiade\nIm März: Riesengemüse, Drachenfest, dritte Rallye und Ostereiersuche\nAm Spiel selbst ändert sich mit diesem Update nichts"
+  },
   {
    "version": "1.2.0",
    "date": "2026-12-30",
@@ -149,6 +154,92 @@
    "name": "Harvest-Town-128x.zip",
    "sha1": "09abacf0f55199cbe496084b86fc4af0853955cb",
    "size": 93518061
+  }
+ ],
+ "plans": [
+  {
+   "from": "2026-12-31",
+   "to": "2027-01-06",
+   "name": "Jeden Tag ein kleines Update",
+   "text": "Talkarte, Ordnen per Klick, Talzeitung, tägliche Aufgaben und mehr"
+  },
+  {
+   "from": "2027-01-01",
+   "to": "2027-01-03",
+   "name": "Regenbogenparty",
+   "text": "Nach Regen kommt manchmal ein Regenbogen, dann wird die Ernte besser"
+  },
+  {
+   "from": "2027-01-08",
+   "to": "2027-01-10",
+   "name": "Matschiges Dorf",
+   "text": "Mit dem Besen die Häuser putzen und Geschenke bekommen"
+  },
+  {
+   "from": "2027-01-15",
+   "to": "2027-01-17",
+   "name": "Glühwürmchen-Nacht",
+   "text": "Leuchtende Schwärme fangen und Laternen füllen"
+  },
+  {
+   "from": "2027-01-22",
+   "to": "2027-01-24",
+   "name": "Rennstrecken-Rallye",
+   "text": "Wetten, selbst fahren und Streckenteile gewinnen"
+  },
+  {
+   "from": "2027-01-29",
+   "to": "2027-01-31",
+   "name": "Schatzsuche",
+   "text": "Kartenstücke finden und am Kreuz graben"
+  },
+  {
+   "from": "2027-02-05",
+   "to": "2027-02-07",
+   "name": "Maskenfest",
+   "text": "Wer steckt hinter welcher Maske?"
+  },
+  {
+   "from": "2027-02-12",
+   "to": "2027-02-14",
+   "name": "Herzenspost",
+   "text": "Zum Valentinstag Briefe austragen"
+  },
+  {
+   "from": "2027-02-19",
+   "to": "2027-02-21",
+   "name": "Rennstrecken-Rallye",
+   "text": "Das zweite Rennwochenende"
+  },
+  {
+   "from": "2027-02-26",
+   "to": "2027-02-28",
+   "name": "Wichtel-Olympiade",
+   "text": "Die Wichtel treten gegeneinander an"
+  },
+  {
+   "from": "2027-03-05",
+   "to": "2027-03-07",
+   "name": "Riesengemüse",
+   "text": "Wer zieht das größte Gemüse?"
+  },
+  {
+   "from": "2027-03-12",
+   "to": "2027-03-14",
+   "name": "Drachenfest",
+   "text": "Drachen bauen und am Strand steigen lassen"
+  },
+  {
+   "from": "2027-03-19",
+   "to": "2027-03-21",
+   "name": "Rennstrecken-Rallye",
+   "text": "Das dritte Rennwochenende"
+  },
+  {
+   "from": "2027-03-26",
+   "to": "2027-03-28",
+   "name": "Ostereiersuche",
+   "text": "Bunte Eier im ganzen Tal finden"
   }
  ]
 }
