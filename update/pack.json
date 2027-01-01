@@ -63,8 +63,13 @@
   ]
  },
  "format": 1,
- "version": "1.3.02",
+ "version": "1.3.1",
  "news": [
+  {
+   "version": "1.3.1",
+   "date": "2027-01-01",
+   "text": "Neu: Talkarte mit der Taste M oder über das Buch\nAlle acht Bereiche mit Wegen, Häusern und deinem Standort\nZeig auf ein Haus und du siehst, wer dort wohnt und wann heute offen ist\nDie Karte zeigt, wo die Bewohner gerade sind"
+  },
   {
    "version": "1.3.02",
    "date": "2026-12-30",
@@ -165,9 +170,9 @@
    "once": true
   },
   {
-   "path": "mods/HT_Valley-1.3.02.jar",
-   "name": "HT_Valley-1.3.02.jar",
-   "sha1": "c14c338105260f8b5c726d32363cc6e5228b1838",
+   "path": "mods/HT_Valley-1.3.1.jar",
+   "name": "HT_Valley-1.3.1.jar",
+   "sha1": "627fabd4cd68cb233045be5ee1146fce4ae94836",
    "size": 2513331
   }
  ],
